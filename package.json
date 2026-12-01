@@ -1,0 +1,20 @@
+{
+  "name": "esg-delta",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "eval": "npm run build && node evals/run_evals.mjs && node evals/run_edge_cases.mjs",
+    "start": "npm run build && node server.mjs",
+    "start:prod": "node server.mjs",
+    "eval:real": "npm run build && node evals/run_evals.mjs",
+    "eval:edge": "npm run build && node evals/run_edge_cases.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2"
+  }
+}

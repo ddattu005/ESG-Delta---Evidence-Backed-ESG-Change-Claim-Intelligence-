@@ -1,0 +1,10 @@
+ESG Delta deterministic regression evaluation
+================================================
+Real observations:        32
+Gold comparisons:         21
+Status alignment:         21/21 (100.0%)
+Exact event alignment:    21/21 (100.0%)
+MJ -> GJ normalization:   PASS (702499588.61 MJ -> 702499.58861 GJ)
+Scope composition check:  PASS (S1 31.3%, S2 -11.0%, combined -3.2%)
+
+All frozen human-reviewed regression cases matched.

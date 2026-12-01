@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Evidence-backed ESG comparability analysis for Indian BRSR disclosures." />
+  <title>ESG Delta — Change Investigator</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <div>
+        <strong>ESG Delta</strong>
+        <span>Change Investigator</span>
+      </div>
+    </div>
+    <div class="engine-note">Deterministic comparison · source-linked evidence · no LLM</div>
+  </header>
+
+  <main>
+    <section class="intro">
+      <div>
+        <h1>Before interpreting an ESG change, verify that the values are comparable.</h1>
+        <p>ESG Delta preserves as-reported history, restatement lineage, methodology, reporting boundaries and source pages so an analyst can distinguish operational movement from disclosure-basis change.</p>
+      </div>
+      <div class="dataset-note">
+        <strong>v1 research set</strong>
+        <span>32 real observations · Infosys + Wipro · 21 frozen human-reviewed comparisons</span>
+      </div>
+    </section>
+
+    <section class="flagships" aria-label="Flagship cases">
+      <div class="section-heading">
+        <h2>Flagship cases</h2>
+        <p>Open a real filing failure mode in one click.</p>
+      </div>
+      <div id="caseButtons" class="case-grid"></div>
+    </section>
+
+    <section class="workspace">
+      <div class="section-heading">
+        <h2>Investigate another pair</h2>
+        <p>Select two immutable observations from the same canonical metric.</p>
+      </div>
+      <div class="controls">
+        <div><label for="company">Company</label><select id="company"></select></div>
+        <div><label for="metric">Metric</label><select id="metric"></select></div>
+        <div><label for="left">Observation A</label><select id="left"></select></div>
+        <div><label for="right">Observation B</label><select id="right"></select></div>
+        <button id="run">Compare observations</button>
+      </div>
+    </section>
+
+    <section id="result" class="result hidden" aria-live="polite">
+      <div class="verdict-bar">
+        <div>
+          <span class="muted-label">Comparability verdict</span>
+          <div id="status" class="status"></div>
+        </div>
+        <div class="delta-block">
+          <span class="muted-label" id="deltaLabel">Normalized difference</span>
+          <div id="delta" class="delta"></div>
+        </div>
+      </div>
+
+      <div class="diff-grid">
+        <article class="observation-card">
+          <div class="card-head"><span id="leftKind" class="obs-kind"></span><span>Observation A</span></div>
+          <div id="leftCard"></div>
+        </article>
+        <article class="observation-card">
+          <div class="card-head"><span id="rightKind" class="obs-kind"></span><span>Observation B</span></div>
+          <div id="rightCard"></div>
+        </article>
+      </div>
+
+      <div class="analysis-grid">
+        <article class="analysis-panel">
+          <h2>Detected evidence events</h2>
+          <div id="events" class="chips"></div>
+          <h2>Why this verdict</h2>
+          <ul id="reasons"></ul>
+        </article>
+        <article class="analysis-panel guidance-panel">
+          <h2>Analyst guidance</h2>
+          <p id="guidance"></p>
+          <div id="composition" class="composition hidden"></div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>Research prototype · conclusions remain reviewable against the cited filings.</footer>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

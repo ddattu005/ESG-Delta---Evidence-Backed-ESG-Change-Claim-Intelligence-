@@ -1,0 +1,11 @@
+ESG Delta synthetic edge-case tests
+================================================
+PASS  unconfirmed observation -> insufficient evidence
+      status=INSUFFICIENT_EVIDENCE; events=NONE; delta=0
+PASS  non-numeric value -> insufficient evidence
+      status=INSUFFICIENT_EVIDENCE; events=NONE; delta=null
+PASS  GJ vs MJ -> deterministic normalization
+      status=COMPARABLE; events=UNIT_NORMALIZED; delta=0
+
+Synthetic edge cases:     3/3 passed
+Coverage note:            These fixtures are isolated tests, not part of the 21-case real-filing gold benchmark.
